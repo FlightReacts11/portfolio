@@ -14,7 +14,7 @@ function Projects() {
                     projectLink={"https://flightreacts11.github.io/ojt-calculator/"}
                     codeLink={"https://github.com/FlightReacts11/ojt-calculator"}
                     image={Childcare}
-                    description={"Built a timecard solution for the Child Care Apprenticeship Program for Pinellas County Schools."}
+                    description={"Built a timecard solution for the Child Care Apprenticeship Program for Pinellas County Schools. I built it for the students of the program to make keeping track of their hours easier."}
                 />
 
                 <FunctionalProjects
@@ -22,7 +22,7 @@ function Projects() {
                     projectLink={"https://youtu.be/wlCiKe1TkG8?si=Z6ndf8KGz-F1u6KH"}
                     codeLink={"https://github.com/FlightReacts11/youtube"}
                     image={Youtube}
-                    description={"Built graphics for a YouTube series with React. Took advantage of Reacts reusability to streamline changes from video to video."}
+                    description={"Built graphics for a YouTube series with React. Took advantage of React's reusability to streamline changes from video to video."}
                 />
 
                 <FunctionalProjects
@@ -38,7 +38,7 @@ function Projects() {
                     projectLink={"https://flightreacts11.github.io/smash-hits/"}
                     codeLink={"https://github.com/FlightReacts11/smash-hits"}
                     image={Imdb}
-                    description={"Built a project using IMDBs database to fetch and display data including poster, name, trailer, etc."}
+                    description={"Built a project using IMDB's database to fetch and display data including poster, name, trailer, etc."}
                 />
             </div>
         </section>
